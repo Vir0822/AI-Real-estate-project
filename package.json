@@ -15,13 +15,13 @@
     "embeddings:generate": "node --env-file-if-exists=.env --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/generate-embeddings.mjs"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.23.0",
+    "@anthropic-ai/sdk": "^1.25.0",
     "@upstash/ratelimit": "^2.2.4",
     "@upstash/redis": "^1.41.1",
     "class-variance-authority": "^0.7.1",
     "cn": "^0.5.2",
-    "lru-cache": "^11.6.3",
-    "lucide-react": "^1.94.0",
+    "lru-cache": "^11.6.6",
+    "lucide-react": "^1.96.0",
     "motion": "^14.9.0",
     "next": "16.5.3",
     "radix-ui": "^1.9.1",
