@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+# Read-only token: this workflow only checks the code, it never needs to write to the repository.
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    # Actions are pinned to a full commit SHA, not a tag: a tag can be moved to other code (e.g. if the action's
+    # repository is compromised), a commit can't. Dependabot (github-actions) proposes the updates.
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          # The job only reads the code: don't leave the token in .git/config for later steps (dependency scripts).
+          persist-credentials: false
+
+      # The pnpm version comes from the "packageManager" field in package.json.
+      - uses: pnpm/action-setup@b906affcce14559ad1aafd4ab0e942779e9f58b1 # v4.3.0
+
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Lint
+        run: pnpm lint
+
+      - name: Type check
+        run: pnpm typecheck
+
+      - name: Tests
+        run: pnpm test
+
+      - name: Known vulnerabilities in production dependencies
+        run: pnpm audit --prod
+
+      - name: Serious vulnerabilities in development tools
+        run: pnpm audit --audit-level high
+
+      # No secrets here on purpose: the build must work with none, like a fresh clone does.
+      - name: Build
+        run: pnpm build

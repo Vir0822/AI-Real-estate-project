@@ -1,0 +1,43 @@
+/**
+ * Every remote photo the site shows. next.config.ts lets the image optimizer fetch exactly these and nothing
+ * else: with the whole host allowed, anyone could have it process any Unsplash photo and use up the quota.
+ * lib/config/remote-images.test.ts fails if a photo is used without being listed here. Next.js accepts 50 at most.
+ */
+export const REMOTE_IMAGES = [
+  "https://images.unsplash.com/photo-1472851294608-062f824d29cc?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1484101403633-562f891dc89a?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1555636222-cae831e670b3?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=80",
+  "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1570126618953-d437176e8c79?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80",
+  "https://images.unsplash.com/photo-1573497019236-17f8177b81e8?auto=format&fit=crop&crop=faces&w=800&h=1000&q=80",
+  "https://images.unsplash.com/photo-1576868946232-c4696d176be9?auto=format&fit=crop&w=900&q=80",
+  "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1584622781564-1d987f7333c1?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1600573472592-401b489a3cdc?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1604014237800-1c9102c219da?auto=format&fit=crop&w=1920&q=80",
+  "https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1613977257592-4871e5fcd7c4?auto=format&fit=crop&w=1600&q=80",
+  "https://images.unsplash.com/photo-1630252421399-ddde79af47b3?auto=format&fit=crop&w=900&q=80",
+  "https://images.unsplash.com/photo-1636125657985-7384a5478f5a?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1682184507208-0893c2ccdd7c?auto=format&fit=crop&w=900&q=80",
+  "https://images.unsplash.com/photo-1709426553862-03a9e57cbe6a?auto=format&fit=crop&w=900&q=80",
+  "https://images.unsplash.com/photo-1751945965597-71171ec7a458?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1754613389158-3b13a051a81a?auto=format&fit=crop&w=1000&q=80",
+  "https://images.unsplash.com/photo-1757356657991-c3fd6e2e812e?auto=format&fit=crop&w=1920&q=80",
+  "https://images.unsplash.com/photo-1758030320753-dbfce21007b2?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1774200981075-a728eaaa3824?auto=format&fit=crop&w=1000&q=80",
+  "https://images.unsplash.com/photo-1777268209440-296c2bb6facf?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1788501212432-9af7b69da58b?auto=format&fit=crop&w=1600&q=85",
+]
