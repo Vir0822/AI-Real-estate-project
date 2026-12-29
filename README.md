@@ -50,7 +50,7 @@ Quien compra para invertir suele tener la información dispersa. AI Real Estate 
 
 ## Instalación y ejecución
 
-Requiere Node.js 22.18+ y pnpm.
+Requiere Node.js 24 y pnpm.
 
 ```bash
 git clone https://github.com/Vir0822/AI-Real-estate-project.git
