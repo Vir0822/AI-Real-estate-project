@@ -1,5 +1,6 @@
 import 'server-only';
 import { z } from "zod"
+import { EMBEDDING_MODEL } from "@/lib/config/embedding-model"
 import type { Property } from "@/types/property"
 import propertyEmbeddings from "@/mocks/property-embeddings.json"
 
@@ -7,8 +8,6 @@ interface PropertyEmbedding {
   id: string
   embedding: number[]
 }
-
-const MODEL = "voyage-3.5-lite"
 
 /** Vectors of another length can't be compared: the ranking would be noise presented as real results. */
 const voyageResponse = z.object({
@@ -36,7 +35,7 @@ async function embedQuery(query: string, signal: AbortSignal): Promise<number[]>
   const response = await fetch("https://api.voyageai.com/v1/embeddings", {
     method: "POST",
     headers: { Authorization: `Bearer ${apiKey}`, "Content-Type": "application/json" },
-    body: JSON.stringify({ model: MODEL, input: [query], input_type: "query" }),
+    body: JSON.stringify({ model: EMBEDDING_MODEL, input: [query], input_type: "query" }),
     // Without a limit, a stalled Voyage call would hold the assistant request open.
     signal: AbortSignal.any([signal, AbortSignal.timeout(8_000)]),
   })

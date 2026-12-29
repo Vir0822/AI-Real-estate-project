@@ -3,7 +3,7 @@
 ![Next.js](https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
 ![Anthropic Claude](https://img.shields.io/badge/Claude-Haiku_5.5-D97757?logo=anthropic&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-385_tests-6E9F18?logo=vitest&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-386_tests-6E9F18?logo=vitest&logoColor=white)
 
 **Trabajo de Fin de Máster — Máster de Desarrollo con IA (BIG School).**
 
@@ -46,7 +46,7 @@ Quien compra para invertir suele tener la información dispersa. AI Real Estate 
 - **Backend:** Route Handlers y Server Actions de Next.js, Zod y Upstash Redis. Datos en `mocks/`, sin base de datos.
 - **IA:** Claude (Anthropic, tool calling) y Voyage AI (búsqueda semántica).
 - **Automatización:** Make + Gmail para el formulario de contacto.
-- **Calidad:** Vitest (385 tests), ESLint y CI en GitHub Actions.
+- **Calidad:** Vitest (386 tests), ESLint y CI en GitHub Actions.
 
 ## Instalación y ejecución
 

@@ -21,6 +21,15 @@ describe("cosineSimilarity", () => {
   })
 })
 
+describe("the saved embeddings", () => {
+  // A listing without its embedding would never show up in semantic search, and nothing would say so.
+  it("cover every listing once, and no other", () => {
+    const listed = properties.map(({ id }) => id).sort()
+    const embedded = propertyEmbeddings.map(({ id }) => id).sort()
+    expect(embedded).toEqual(listed)
+  })
+})
+
 describe("semanticSearchProperties", () => {
   const search = (body: unknown) => {
     vi.stubGlobal("fetch", async () => Response.json(body))
